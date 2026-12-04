@@ -1,6 +1,10 @@
-# verisql-grpo-agent
+# VeriSQL-RLVR
 
 Self-improving **Text-to-SQL + tool-calling agent** post-trained with **GRPO + verifiable rewards (RLVR)** on a consumer GPU, then served with a **LangGraph** schema → SQL → sandbox → retry loop.
+
+**Repo:** [github.com/radadiavasu/verisql-rlvr](https://github.com/radadiavasu/verisql-rlvr)
+
+Research-oriented codebase: reproducible data, reward functions, training script, agent runtime, and benchmark tables. A write-up / paper can slot in later under `docs/` or as a linked PDF.
 
 ## Why
 
@@ -14,6 +18,9 @@ Small open-weight coder models often fail strict schema / multi-table SQL. This 
 ## Setup
 
 ```powershell
+git clone https://github.com/radadiavasu/verisql-rlvr.git
+cd verisql-rlvr
+
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 
@@ -21,6 +28,8 @@ python -m venv .venv
 pip install torch --index-url https://download.pytorch.org/whl/cu124
 pip install -r requirements.txt
 ```
+
+> **Note:** Trained LoRA adapters under `outputs/` are **not** shipped in git (large / regenerable). Run `train_grpo.py` locally, or attach weights via Hugging Face Hub later if you publish them.
 
 ## Quick start
 
