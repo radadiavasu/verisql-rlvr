@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Model / training artifacts (adapters can be large)
+outputs/
+*.safetensors
+*.bin
+*.pt
+*.pth
+wandb/
+runs/
+
+# Data regenerable via build_dataset.py — keep schemas/seeds in code
+# Uncomment next lines if DBs/JSONL should not be committed:
+# data/*.db
+# data/*.jsonl
+
+# IDE / OS / editor tooling (keep the public research tree clean)
+.idea/
+.vscode/
+.cursor/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Graphify (local knowledge graph)
+graphify-out/
+
+# Hugging Face cache (if ever local)
+.cache/

@@ -1,0 +1,17 @@
+# Core (Milestone 1–2)
+pytest>=8.0.0
+
+# Post-training / RL (Milestone 3)
+# Install CUDA torch explicitly (CPU wheels break QLoRA), e.g.:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu124
+torch>=2.2.0
+transformers>=4.46.0
+accelerate>=0.34.0
+peft>=0.13.0
+bitsandbytes>=0.44.0
+trl>=0.12.0
+datasets>=3.0.0
+
+# Agent runtime (Milestone 4)
+langgraph>=0.2.0
+langchain-core>=0.3.0
